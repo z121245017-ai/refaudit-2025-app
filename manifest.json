@@ -1,0 +1,10 @@
+{
+  "name": "引文尺 2025",
+  "entry": "index.html",
+  "mode": "offline-first",
+  "payments": {
+    "provider": "WeaveFox Vibe Pay",
+    "status": "unconfigured"
+  },
+  "note": "通用静态交付包；并非已通过 WeaveFox 导入或线上支付验收。"
+}
